@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Training artifacts
+checkpoints/
+outputs/
+
+# Dataset — large MRI volumes (download separately)
+Task05_Prostate/Train_images/
+Task05_Prostate/Train_masks/
+Task05_Prostate/Test_images/
+Task05_Prostate/imagesTr/
+Task05_Prostate/labelsTr/
+Task05_Prostate/imagesTs/
+
+# OS
+.DS_Store
+Thumbs.db
